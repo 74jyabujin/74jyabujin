@@ -1,3 +1,4 @@
-<p align=center> <body><img src="https://github.com/SpokeIsCut/SpokeIsCut/blob/f2c743aaa5f0847d41790038d3c91644dd06fe59/spoke-is-here-spoke.webp" alt=""</body>
+<p align=center> <body><img src="https://github.com/74jyabujin/SpokeIsCut/blob/2ca6280be1171d98c3f705286da958069fc8a43c/visual-stim-stimboards.webp" alt=""</body>
 　
-⠀   ⠀⠀⠀⠀⠀  $${\color{#69586a}I \space luv \space u \space and \space hate \space me! \space I \space should've \space cut \space deeper \space :/}$$
+⠀   ⠀⠀⠀⠀⠀  $${\color{#ccdede}leleleleleleee}$$
+  
