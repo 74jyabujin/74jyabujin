@@ -1,4 +1,4 @@
-<p align=center> <body><img src="https://github.com/74jyabujin/SpokeIsCut/blob/2ca6280be1171d98c3f705286da958069fc8a43c/visual-stim-stimboards.webp" alt=""</body>
+<p align=center> <body><img src="https://github.com/ouuhT-T/74jyabujin/blob/385937653a1b2e807c39b2a0e36df3dafedc0921/Untitled309_20261230190001%20(1).png" alt=""</body>
 　
-⠀   ⠀⠀⠀⠀⠀  $${\color{#ccdede}leleleleleleee}$$
+⠀   ⠀⠀⠀⠀⠀  $${\color{#fff09c}T-T}$$
   
